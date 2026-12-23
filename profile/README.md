@@ -14,8 +14,8 @@
 
 <p align="center">
   <a href="https://github.com/drthimble/drthimble/releases/latest"><b>Download</b></a> ·
-  <a href="#install">Install</a> ·
-  <a href="#what-you-need-besides">What you need</a> ·
+  <a href="#user-content-install">Install</a> ·
+  <a href="#user-content-what-you-need-besides">What you need</a> ·
   <a href="https://github.com/drthimble/drthimble#a-recommended-memory-setup">Recommended setup</a>
 </p>
 
