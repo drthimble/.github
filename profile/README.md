@@ -16,6 +16,7 @@
   <a href="https://github.com/drthimble/drthimble/releases/latest"><b>Download</b></a> ·
   <a href="#user-content-install">Install</a> ·
   <a href="#user-content-what-you-need-besides">What you need</a> ·
+  <a href="#user-content-everything-on-one-mac">All on one Mac</a> ·
   <a href="https://github.com/drthimble/drthimble#a-recommended-memory-setup">Recommended setup</a>
 </p>
 
@@ -65,8 +66,13 @@ optional; an LLM and git are enough to start with.
 
 [What happens without each of them](https://github.com/drthimble/drthimble#what-you-need-besides)
 
-**Everything on one Mac:** a Mac mini M4 Pro with 64 GB runs all of these locally.
-[The setup, step by step](https://github.com/drthimble/drthimble/blob/main/docs/example-mac.md), with the times it takes.
+## Everything on one Mac
+
+No cloud needed: a Mac mini M4 Pro with 64 GB of memory runs the LLM, the embedding server, the
+reranker and Hindsight, all at the same time. It reads about 550 tokens per second, writes about 55,
+and a search by meaning takes less than a second.
+
+**[The setup, step by step →](https://github.com/drthimble/drthimble/blob/main/docs/example-mac.md)**
 
 ## Install
 
