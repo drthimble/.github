@@ -23,7 +23,7 @@ and lets your AI clients look things up in it.
 
 Spine and Thalamus also work on their own.
 
-<a href="https://github.com/drthimble/spine"><img src="https://raw.githubusercontent.com/drthimble/spine/main/docs/images/spine-chats.png" alt="Spine's app: the imported chats, each with its source, date and summary"></a>
+<a href="https://github.com/drthimble/spine"><img src="https://raw.githubusercontent.com/drthimble/spine/main/docs/images/spine-tour.gif" alt="A tour of Spine's app: approve a chat for a shared wiki, confirm an edit Spine proposes, and the topic page it writes"></a>
 
 ---
 
