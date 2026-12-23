@@ -65,6 +65,9 @@ optional; an LLM and git are enough to start with.
 
 [What happens without each of them](https://github.com/drthimble/drthimble#what-you-need-besides)
 
+**Everything on one Mac:** a Mac mini M4 Pro with 64 GB runs all of these locally.
+[The setup, step by step](https://github.com/drthimble/drthimble/blob/main/docs/example-mac.md), with the times it takes.
+
 ## Install
 
 1. Install git, download the zip of the [latest release](https://github.com/drthimble/drthimble/releases/latest) and extract it.
