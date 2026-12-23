@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drthimble/drthimble/main/icon/drthimble-logo.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drthimble/.github/main/profile/drthimble-night.png">
     <img src="https://raw.githubusercontent.com/drthimble/drthimble/main/icon/drthimble-day.svg" alt="" width="120">
   </picture>
 </p>
