@@ -27,7 +27,7 @@ Spine and Thalamus also work on their own.
 
 ---
 
-A private project by Dr. Thimo-Christian Göllnitz ([tcgoellnitz](https://github.com/tcgoellnitz)),
+A private project by Dr. Thimo-Christian Göllnitz ([Goellnitz](https://github.com/Goellnitz)),
 largely written by AI coding agents. Issues are welcome, support is best effort, and I do not take
 outside contributions for now. Please report security problems to security@drthimble.com.
 Licensed under the Apache License 2.0.
