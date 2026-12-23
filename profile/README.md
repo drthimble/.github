@@ -26,10 +26,10 @@ and lets your AI clients look things up in it.
 > your AI chats → **Spine** → memory banks and wikis → **Thalamus** → your AI clients
 
 | Project | What it does |
-|---|---|
-| [**Dr.Thimble**](https://github.com/drthimble/drthimble) | **Start here.** One zip and one script install both programs on macOS, Windows and Linux. |
-| [**Spine**](https://github.com/drthimble/spine) | Collects your chats from ChatGPT, Claude, Claude Code, Perplexity, Hermes and OpenWebUI, and writes them into [Hindsight](https://github.com/hindsightai/hindsight) memory banks and git wikis. |
-| [**Thalamus**](https://github.com/drthimble/thalamus) | The MCP server your AI clients read that memory through: one address, a token and rights per client, and a trust level on every result. |
+|:-:|---|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drthimble/.github/main/profile/drthimble-night.png"><img src="https://raw.githubusercontent.com/drthimble/drthimble/main/icon/drthimble-day.svg" alt="" width="56"></picture><br>[**Dr.Thimble**](https://github.com/drthimble/drthimble) | **Start here.** One zip and one script install both programs on macOS, Windows and Linux. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drthimble/.github/main/profile/spine-night.png"><img src="https://raw.githubusercontent.com/drthimble/spine/main/spine_app/web/static/spine-day.svg" alt="" width="56"></picture><br>[**Spine**](https://github.com/drthimble/spine) | Collects your chats from ChatGPT, Claude, Claude Code, Perplexity, Hermes and OpenWebUI, and writes them into [Hindsight](https://github.com/hindsightai/hindsight) memory banks and git wikis. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drthimble/.github/main/profile/thalamus-night.png"><img src="https://raw.githubusercontent.com/drthimble/thalamus/main/src/thalamus/interfaces/web/static/thalamus-day.svg" alt="" width="56"></picture><br>[**Thalamus**](https://github.com/drthimble/thalamus) | The MCP server your AI clients read that memory through: one address, a token and rights per client, and a trust level on every result. |
 
 Spine and Thalamus also work on their own.
 
