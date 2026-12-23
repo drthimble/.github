@@ -38,18 +38,21 @@ Spine and Thalamus also work on their own.
 
 **Spine:** approve a chat for a shared wiki, confirm an edit Spine proposes, and read the topic page it writes.
 
-<a href="https://github.com/drthimble/spine"><img src="https://raw.githubusercontent.com/drthimble/spine/main/docs/images/spine-tour.gif" alt="A tour of Spine's app: approve a chat for a shared wiki, confirm an edit Spine proposes, and the topic page it writes"></a>
+<a href="https://github.com/drthimble/spine/blob/main/docs/spine-tour.md"><img src="https://raw.githubusercontent.com/drthimble/spine/main/docs/images/spine-tour.gif" alt="A tour of Spine's app: approve a chat for a shared wiki, confirm an edit Spine proposes, and the topic page it writes"></a>
+
+Too fast? The same tours as still pictures, step by step: [Spine](https://github.com/drthimble/spine/blob/main/docs/spine-tour.md) ·
+[Thalamus](https://github.com/drthimble/thalamus/blob/main/docs/thalamus-tour.md) · [setting up Spine](https://github.com/drthimble/spine/blob/main/docs/spine-settings.md)
 
 <details>
 <summary><b>Thalamus:</b> sources with their trust levels, a user's rights, and a token that connects Claude Code</summary>
 <br>
-<a href="https://github.com/drthimble/thalamus"><img src="https://raw.githubusercontent.com/drthimble/thalamus/main/docs/images/thalamus-tour.gif" alt="A tour of Thalamus' app: the sources with their trust levels, a user's rights, and a token that connects Claude Code"></a>
+<a href="https://github.com/drthimble/thalamus/blob/main/docs/thalamus-tour.md"><img src="https://raw.githubusercontent.com/drthimble/thalamus/main/docs/images/thalamus-tour.gif" alt="A tour of Thalamus' app: the sources with their trust levels, a user's rights, and a token that connects Claude Code"></a>
 </details>
 
 <details>
 <summary><b>Setting up Spine:</b> sources, tags and language model, wikis and Hindsight banks, backup</summary>
 <br>
-<a href="https://github.com/drthimble/spine/blob/main/docs/app-settings.md"><img src="https://raw.githubusercontent.com/drthimble/spine/main/docs/images/spine-settings.gif" alt="A tour of Spine's settings: sources, tags and language model, wikis and Hindsight banks, backup"></a>
+<a href="https://github.com/drthimble/spine/blob/main/docs/spine-settings.md"><img src="https://raw.githubusercontent.com/drthimble/spine/main/docs/images/spine-settings.gif" alt="A tour of Spine's settings: sources, tags and language model, wikis and Hindsight banks, backup"></a>
 </details>
 
 ## What you need besides
