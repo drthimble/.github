@@ -90,5 +90,6 @@ No Python setup needed. [Updating, uninstalling and the details](https://github.
 
 A private project by Dr. Thimo-Christian Göllnitz ([Goellnitz](https://github.com/Goellnitz)),
 largely written by AI coding agents. Issues are welcome, support is best effort, and I do not take
-outside contributions for now. Please report security problems to security@drthimble.com.
+outside contributions for now. For anything that does not belong in a public issue, write to
+contact@drthimble.com; please report security problems to security@drthimble.com.
 Licensed under the Apache License 2.0.
